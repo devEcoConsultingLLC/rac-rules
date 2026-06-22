@@ -1,0 +1,402 @@
+# Resilient America Preparedness Challenge
+
+## Official Rules: Track B (Startups)
+
+**Organizer:** devEco Consulting LLC
+**Contest:** Resilient America Preparedness Challenge ("the Challenge")
+**Track:** Track B, Startups
+**Host platform:** deveco.io
+**Contact:** help@thedeveco.com
+
+**Version:** 1.0
+**Effective date:** [CONFIRM: YYYY-MM-DD]
+**Last updated:** [CONFIRM: YYYY-MM-DD]
+
+---
+
+### About this document
+
+These Official Rules are the binding terms for Track B (Startups) of the Resilient America Preparedness Challenge. They sit underneath the plain-language overview published on deveco.io. The overview explains the spirit of the Challenge and what you are building toward. This document is the legal agreement your organization accepts when it enters.
+
+A separate Official Rules document governs Track A (Developers). You may participate in only one track, as described in Section 4. These Official Rules incorporate the overview and the community rules published on deveco.io. By entering, you also agree to follow the community rules.
+
+If anything in the overview or the community rules appears to conflict with these Official Rules, these Official Rules control. If anything here is unclear, contact us at help@thedeveco.com before you enter.
+
+By entering the Challenge, your organization agrees to every term in this document.
+
+---
+
+## Table of contents
+
+1. Definitions
+2. Organizer, Sponsor, and Partners
+3. Contest period and key dates
+4. Eligibility
+5. How to enter
+6. Project scope and content standards
+7. Export control and end use
+8. Intellectual property
+9. Privacy, data, and publicity
+10. Judging
+11. Dev kits
+12. Prizes
+13. Release and limitation of liability
+14. Code of conduct
+15. Disqualification
+16. Changes, cancellation, fraud, and force majeure
+17. Compliance with law and anti-corruption
+18. General provisions
+19. Contact
+
+---
+
+## 1. Definitions
+
+In these Official Rules:
+
+- **"Organizer," "we," "us," "our"** means devEco Consulting LLC.
+- **"Sponsor"** means [CONFIRM: Qualcomm legal entity name, for example Qualcomm Technologies, Inc.], acting through its Qualcomm for Good social impact initiative, who supports the Challenge.
+- **"Partner Organizations"** means the Edge AI Foundation, Arduino, Edge Impulse, and any other organizations identified on deveco.io as supporting, judging, or providing resources, platforms, or tools for the Challenge.
+- **"Challenge"** means the Resilient America Preparedness Challenge as described in these Official Rules and on deveco.io.
+- **"Track B"** means the Startups track, which these Official Rules govern.
+- **"Entrant," "you," "your"** means a registered United States entity that enters, attempts to enter, or participates in Track B, acting through its Authorized Representative.
+- **"Authorized Representative"** means the natural person, 18 or older, who enters on the Entrant's behalf, who is authorized to bind the Entrant to these Official Rules, and who is the account of record and primary contact for the Entry.
+- **"Proposal"** means a Stage One submission published on deveco.io.
+- **"Project"** means a Stage Two submission, including its source repository, writeup, and demo. For Track B, the target is a production-ready deployment and systems integration.
+- **"Entry"** means a Proposal or Project, as the context requires.
+- **"Dev Kit"** means the Resilient America Preparedness Challenge Dev Kit provided to selected Semi-Finalists.
+- **"Semi-Finalist"** means an Entrant selected as one of the Top 50 Innovators.
+- **"Grand Prize Winner"** means the Entrant selected for the top award of the Challenge.
+
+---
+
+## 2. Organizer, Sponsor, and Partners
+
+The Challenge is organized and administered by devEco Consulting LLC, supported by the Sponsor and the Partner Organizations. devEco Consulting LLC is responsible for running the Challenge, including selection, judging coordination, communications, and prize fulfillment, except where these Official Rules assign a responsibility to another party. The Partner Organizations include providers of the platforms and tools used in the Challenge, including the dev kit hardware and the on-device model tooling identified on deveco.io.
+
+The Sponsor and Partner Organizations are not responsible for the administration of the Challenge unless stated otherwise in these Official Rules.
+
+---
+
+## 3. Contest period and key dates
+
+All dates and times below are in Pacific Time (PT). The Challenge runs from the launch date through the finale.
+
+| Milestone | Date and time (PT) |
+| --- | --- |
+| Launch and Proposals open | July 31, 2026 at [CONFIRM: HH:MM] PT |
+| Proposal submission deadline | [CONFIRM: YYYY-MM-DD] at 11:59 PM PT |
+| Top 50 Semi-Finalists announced | August 10, 2026 [CONFIRM] |
+| Hardware sprint begins | [CONFIRM: YYYY-MM-DD] |
+| In-person showcase, Washington, D.C. | [CONFIRM: YYYY-MM-DD] |
+| Final Project submission deadline | [CONFIRM: YYYY-MM-DD] at 11:59 PM PT |
+| Final evaluation | October 22, 2026 |
+| Winner announcement | [CONFIRM: October 22 or 23, 2026] |
+
+Notes on these dates, to confirm before publishing:
+
+- The published timeline lists Semi-Finalist selection on August 10, 2026, so the Proposal submission deadline must fall on or before that date. Confirm the exact proposal cutoff.
+- Confirm the date of the in-person showcase in Washington, D.C., and whether it is a mid-sprint event or part of the final results. The overview describes presenting in Washington, D.C. and then refining before results are announced, while the prizes page ties an in-person presentation to the results unveil. Resolve which it is.
+- The overview and prizes pages say results are unveiled October 22, 2026. The status timeline lists the announcement on October 23, 2026. Confirm a single winner announcement date.
+
+Deadlines are firm. An Entry submitted after its stated deadline may be rejected. We confirm exact dates and times at launch and post any changes on deveco.io. We may adjust dates at our discretion, as described in Section 16.
+
+---
+
+## 4. Eligibility
+
+### 4.1 Entity and Authorized Representative
+
+Track B is open only to startups that are registered United States entities. To be eligible, the Entrant must be a registered organization formed and in good standing under the laws of one of the fifty United States or the District of Columbia.
+
+The startup must be an early-stage company that is pre-seed or bootstrapped. [CONFIRM whether you want a precise ceiling, for example a stated maximum amount of external funding raised or a maximum company age, so eligibility can be verified consistently.]
+
+The natural person who enters on the entity's behalf, the Authorized Representative, must be 18 or older, or the age of majority in their place of residence, whichever is greater, and must be authorized to bind the entity to these Official Rules.
+
+### 4.2 Geographic eligibility, sanctions, and restricted persons
+
+The Entrant must be a United States registered entity as described in Section 4.1. Where prize fulfillment or hardware shipment to the Entrant is prohibited or restricted by law, we cannot ship a Dev Kit or award a prize.
+
+The Entrant is not eligible, and we cannot ship a Dev Kit or award a prize, if the Entrant, its Authorized Representative, or any owner of 50 percent or more of the Entrant is a "Restricted Person," meaning any person or entity that is (i) listed on any U.S. government restricted or prohibited party list, including the U.S. Department of the Treasury's Specially Designated Nationals and Blocked Persons List and Consolidated Sanctions List, and the U.S. Department of Commerce's Entity List, Unverified List, Denied Persons List, and Military End User List, or any similar list maintained by another applicable authority; (ii) owned 50 percent or more, in the aggregate, or controlled directly or indirectly by one or more such persons or entities; or (iii) otherwise the target of applicable sanctions.
+
+By entering, the Entrant represents that it is a United States registered entity, that neither it nor its Authorized Representative is a Restricted Person, and that its participation does not violate any sanctions or export law that applies to it.
+
+We may, at our discretion, require a winner to complete identity, entity, or eligibility verification before any prize or Dev Kit is awarded, including documentation of the entity's registration, good standing, and funding stage. Where shipment or payment is restricted by law, we may withhold the prize or, where permitted, offer a substitute as described in Section 12.
+
+### 4.3 Conflicts of interest
+
+People and organizations directly involved in running or judging the Challenge cannot win prizes. This includes employees, contractors, officers, and agents of devEco Consulting LLC, the Sponsor, and the Partner Organizations who are engaged in the execution, administration, or judging of the Challenge, and their immediate family members and members of the same household, and any entity they control. These people and entities are welcome to build for fun.
+
+### 4.4 Authorized Representative and the account of record
+
+The Entrant enters as a single organization, acting through one Authorized Representative. The Authorized Representative is the account of record on deveco.io and our sole point of contact for that Entry.
+
+We deal only with the Authorized Representative for notifications, verification, prizes, and disputes. We are not responsible for resolving disputes within the Entrant or among its personnel, owners, or representatives, including how the Entrant allocates any prize. If there is a dispute about who controls an Entry, we treat the registered account holder as the authorized owner. We may require the Entrant to confirm in writing the identity and authority of its Authorized Representative.
+
+### 4.5 One track per entity and per person
+
+You may participate in only one track of the Challenge. An entity entered in Track B, and the individuals who are its founders, owners, employees, or Authorized Representative, may not also enter, join, or be named on an Entry in Track A (Developers), and the same Project may not be submitted in both tracks. If we find the same entity or individual participating in more than one track, we may, at our discretion, disqualify one or all of the affected Entries.
+
+### 4.6 Employer, investor, and institutional policies
+
+The Entrant is solely responsible for confirming that its participation, its Entry, and any prize it accepts comply with any applicable policies and obligations, including those of its investors, employees, partners, and any institution its personnel are affiliated with, and including policies on gifts, outside work, intellectual property, and ownership. devEco Consulting LLC is not liable for the Entrant's failure to obtain any internal or third-party permission it needs.
+
+---
+
+## 5. How to enter
+
+The Challenge runs in two stages.
+
+**Stage One: Submit a Proposal.** Register the Entrant on deveco.io through your Authorized Representative and publish your Proposal there. No code or prototype is required at this stage. A complete Proposal addresses the six items described in the overview: the problem and the community it affects, who benefits, your technical approach including hardware and the edge AI model, why it must run at the edge, how you will share the journey, and an honest read on feasibility.
+
+**Stage Two: The hardware sprint.** The judging panel selects the Top 50 Semi-Finalists and ships each Semi-Finalist a Dev Kit. Semi-Finalists build toward a production-ready deployment and systems integration in the open on deveco.io over the sprint period, using the on-device model tooling identified on deveco.io so the model runs on the device with minimal or no cloud dependency. Your final Project submission includes a source repository with code and any relevant hardware design files, a written project writeup explaining what you built, how it works, and how it deploys, and a short demo by video or live presentation showing the working, deployable system.
+
+To be eligible for judging, the Entrant must be a registered participant, your Entry must be your own original work as described in Section 8, and your Entry must meet the scope and content standards in Section 6. Entries must be submitted in English, or with an English writeup, so that judges can review them.
+
+---
+
+## 6. Project scope and content standards
+
+### 6.1 Scope
+
+Your Project must use edge AI, meaning models that run on the device itself rather than depending on a cloud server, to serve one or more of the five strategic pillars described in the overview, and it must help a real community. The five strategic pillars are:
+
+1. Anticipate and Mitigate Risk.
+2. Strengthen Preparedness and Planning.
+3. Enable Real-Time Response.
+4. Accelerate Recovery and Continuity.
+5. Operate in Mission-Critical Environments.
+
+The scope, including what is encouraged and what is out of scope, is part of these Official Rules. In summary, the following are out of scope and may be rejected or disqualified:
+
+- Projects whose main purpose is lethal weapons, offensive targeting, or military use intended to kill, injure, or maim.
+- Surveillance of individuals or populations, or tracking people without their knowledge and consent.
+- Collecting personal or biometric data without clear consent and real privacy protection.
+- Anything that could reasonably be expected to harm a community rather than help it.
+
+If your Project touches people's data, you must design for privacy and consent and explain those choices in your writeup. When in doubt, ask us before you build.
+
+### 6.2 Content standards
+
+Because Entries are published openly on deveco.io, your Entry, including its writeup, images, and demo, must not contain any of the following. We may reject or remove any Entry that does, at our sole discretion:
+
+- Sexually explicit, pornographic, obscene, or profane content.
+- Content that is unnecessarily violent, or that is hateful toward or derogatory of any group based on ethnicity, race, gender, religion, profession, age, disability, or similar characteristic.
+- Content that defames, harasses, or makes disparaging or knowingly false statements about any person or organization.
+- Content that promotes illegal activity, including illegal drugs or unlawful use of weapons.
+- Content that violates any law or any third party's rights.
+- Content inconsistent with the positive purpose and goodwill of the Challenge.
+
+---
+
+## 7. Export control and end use
+
+This Section is important. Several pillars of the Challenge, including aerospace and mission-critical intelligence and on-device sensing, involve technology that may be subject to export control. Dev Kits are physical hardware that we ship to you, and you may develop or include technology that is itself controlled.
+
+You are solely responsible for ensuring that everything you include in your Entry, including hardware, software, source code, encryption, models, and technical data, complies with all applicable export control and sanctions laws, including the U.S. Export Administration Regulations (EAR), the U.S. International Traffic in Arms Regulations (ITAR), and any equivalent laws that apply to you. Your Entry must not include technology that is export restricted unless you have verified that it is classified EAR99 or is otherwise lawfully exportable, and unless you have any license required.
+
+As a condition of receiving a Dev Kit or any prize, you represent and certify that:
+
+- The Dev Kit and any prize will be used solely for civilian, non-military purposes.
+- They will not be used in any prohibited end use under applicable U.S., E.U., or other export control or sanctions law.
+- They will not be exported, re-exported, transferred, diverted, or otherwise made available, directly or indirectly, to any country, entity, or person subject to applicable sanctions or export restrictions.
+
+You agree not to resell, re-export, transfer, or otherwise distribute any Dev Kit or prize in violation of export law. We may deny shipment, withhold a prize, or, where permitted and at our discretion, offer a substitute, if fulfillment would violate export or sanctions law.
+
+---
+
+## 8. Intellectual property
+
+### 8.1 Ownership and your retained rights
+
+You own your work and keep the credit for it. Except for the license you grant in Section 8.2, we do not claim ownership of your Entry.
+
+You decide how to license your own Project. You are free to release it under any license you choose, including an open source license or a proprietary license. These Official Rules do not require you to adopt any particular license. We encourage building and documenting in the open, but the choice of license for your own work is yours.
+
+### 8.2 License you grant to us
+
+By submitting an Entry, you grant devEco Consulting LLC, the Sponsor, and the Partner Organizations an irrevocable, royalty-free, worldwide, non-exclusive license to:
+
+- Use, review, assess, test, and analyze your Entry and its content in connection with administering and judging the Challenge.
+- Feature, showcase, reproduce, display, and promote your Entry and its content in connection with the Challenge and its promotion, in any media now known or later developed, with attribution to you.
+
+You agree to sign any reasonable documentation we need to exercise these rights. You understand that we are not obligated to use your Entry, even if it is selected as a winner.
+
+You acknowledge that the Sponsor and Partner Organizations may have independently developed or commissioned materials similar or identical to your Entry, and you waive any claim arising from those similarities. Except as described in these Official Rules, you will not receive compensation or credit for our use of your Entry.
+
+### 8.3 Third-party materials and licensing
+
+Your Entry must contain only material that you own or that you have the right to use. This includes hardware, source code (both open source and third party), user interfaces, images, audio, and video. If your Entry includes third-party material, including open source and Creative Commons material, you must comply with the applicable license and clearly cite the source, author, and license in your writeup. Some licenses require attribution or permission even when the material is free to use. You are responsible for meeting those terms.
+
+### 8.4 Originality and prior entries
+
+The Entry you submit to this Challenge must be your own original work. It must not have already won a prize in another contest. You must have obtained any consent, approval, or license you need to submit it.
+
+### 8.5 Indemnification
+
+You represent and warrant that your Entry does not infringe any third party's rights, including patent, copyright, trademark, trade secret, or moral rights. You agree to indemnify and hold harmless devEco Consulting LLC, the Sponsor, and the Partner Organizations against any claim, loss, or expense arising from an alleged infringement or from your breach of these Official Rules.
+
+---
+
+## 9. Privacy, data, and publicity
+
+### 9.1 Project data
+
+If your Project collects or processes data about people, you must build in privacy and consent from the start, and you must explain those choices in your writeup, as described in Section 6.
+
+### 9.2 Personal data
+
+To administer the Challenge, we collect personal data from your Authorized Representative and any other individuals associated with your Entry, which may include name, email address, mailing address, phone number, and other information you provide. By entering, you agree that devEco Consulting LLC, the Sponsor, and the Partner Organizations may use and share this data to operate the Challenge, communicate with you, verify eligibility, and fulfill prizes.
+
+We process this personal data in the United States in line with the privacy policy published on deveco.io. You may contact us at help@thedeveco.com with questions about your data.
+
+### 9.3 Name, likeness, and publicity
+
+If you accept a prize, you agree that devEco Consulting LLC, the Sponsor, and the Partner Organizations may use the Entrant's name, logo, and state of formation, and the name of its Authorized Representative, and may reference your Entry, online and in print and in other media, in connection with the Challenge and its promotion, without further notice or compensation, except where prohibited by law.
+
+---
+
+## 10. Judging
+
+A panel of judges reviews every Entry. The panel includes representatives of the Sponsor, acting through Qualcomm for Good and Qualcomm for Startups, the Partner Organizations, and independent industry, academic, and domain experts. The current panel is identified on deveco.io.
+
+**Stage One selection.** From the Proposals, the panel selects the Top 50 Semi-Finalists. At this stage the idea and the plan are what get judged: the clarity and importance of the problem and the community it serves, the fit to one or more of the five strategic pillars, the soundness of the technical approach and the case for running at the edge, the plan to share the journey, and an honest read on feasibility.
+
+**Stage Two final evaluation, Track B (Startups).** The panel evaluates each Semi-Finalist's Project against the following weighted criteria:
+
+| Criterion | Weight | What it covers |
+| --- | --- | --- |
+| Commercial Viability | 30% | The strength and credibility of the path to a sustainable, deployable offering. |
+| Technical Robustness | 25% | The reliability and quality of the engineering on the edge AI hardware. |
+| Resilience Impact | 25% | The real, demonstrated benefit to a community across the arc from mitigation to recovery. |
+| Integration Feasibility | 20% | How readily the system integrates and deploys with a real partner or in a real setting. |
+
+[CONFIRM: whether the Top 50 Semi-Finalists and the single Grand Prize are selected across both tracks combined, or allocated per track. The published prize counts (50 Dev Kits and one Grand Prize) read as Challenge-wide totals. These Official Rules describe selection and evaluation within Track B using the criteria above. Confirm how the two tracks share or split the 50 Semi-Finalist slots and the Grand Prize so this Section and Section 12 stay consistent.]
+
+If there is a tie among eligible Entries, an additional judge breaks the tie using the same criteria. If we do not receive enough qualifying Entries, we may select fewer Semi-Finalists or winners than planned. The judges' and Organizer's decisions are final and binding on all matters relating to the Challenge.
+
+---
+
+## 11. Dev kits
+
+Dev Kits provided to Semi-Finalists are yours to keep, for this Project and your next one. Dev Kits are provided as-is, without warranty from devEco Consulting LLC, except for any manufacturer warranty that comes with the hardware. Section 7 governs export and end-use conditions for Dev Kits.
+
+If you accept a Dev Kit, you are agreeing to build, document, and submit a Project by the deadline. If you cannot complete a Project, tell us at help@thedeveco.com. We may ask you to return the Dev Kit. If you neither submit a Project nor return the Dev Kit, you may be ineligible for future hardware from us.
+
+---
+
+## 12. Prizes
+
+### 12.1 What prizes are, and substitution
+
+Prizes are described on deveco.io and summarized here. [CONFIRM the approximate retail value (ARV) of the Dev Kit and of the Grand Prize travel and lodging support, and add them where marked. ARV is needed for the verification and tax provisions below.]
+
+For all Top 50 Semi-Finalists:
+
+- A Resilient America Preparedness Challenge Dev Kit, built on Qualcomm Dragonwing in an Arduino form factor, yours to keep. [CONFIRM ARV per unit.]
+- Recognition as a Resilient America Innovator.
+- A featured project page on deveco.io.
+- Access to the Qualcomm and Edge AI Foundation network and its mentors during the sprints.
+- Eligibility for the Innovation Fast-Track described below.
+
+For the Grand Prize Winner (one Project [CONFIRM: per track or Challenge-wide, per Section 10]):
+
+- Top billing at the final results, named the Grand Prize Winner of the Challenge.
+- Travel and lodging support for the Entrant's representatives to attend and present in person. [CONFIRM the approximate value, any caps, the number of representatives covered, and what is and is not covered.]
+- Priority consideration for the Innovation Fast-Track and partner programs, including a commercialization pathway and mentorship, for example the Qualcomm Scalar Program and consideration for a Qualcomm for Good social impact fund grant.
+- A feature across deveco.io and Edge AI Foundation channels.
+- Additional prizes may be announced at the results unveil. [CONFIRM whether additional prizes will be offered, and if so describe them here before publishing.]
+
+**Innovation Fast-Track.** High-potential Projects may be put forward for partner programs that offer a commercialization pathway, mentorship, and visibility to funders. Being named a Semi-Finalist or Grand Prize Winner does not guarantee selection for any partner program. Those decisions rest with the relevant program and its own criteria.
+
+Limit one prize per Entrant.
+
+If an advertised prize becomes unavailable, or if a supply, export, or legal constraint prevents fulfillment, we may substitute a prize of equal or greater value, including a cash equivalent, except where prohibited by law. You may not exchange a prize for cash or other merchandise unless we offer that option.
+
+### 12.2 Notification, verification, and forfeiture
+
+If the Entrant is a potential winner, we will notify the Authorized Representative at the email address provided at entry within [CONFIRM: number, suggest 5] business days after judging concludes. You must respond within [CONFIRM: number, suggest 5] business days and provide any information we need to verify eligibility and fulfill the prize, including entity documentation and contact and shipping details.
+
+We may require the Entrant and its Authorized Representative to sign an affidavit of eligibility, a liability and publicity release, and a W-9 or W-8 BEN tax form, and to provide proof of the entity's registration, good standing, and funding stage. If notification is returned as undeliverable, if you do not respond in time, if you do not provide required information or signed forms, or if the Entrant does not meet eligibility, you forfeit the prize and we may award it to a runner-up.
+
+### 12.3 Taxes
+
+The Entrant is solely responsible for all federal, state, local, and other taxes on any prize it accepts. If a prize is taxable and reportable, we may issue an IRS Form 1099 or equivalent. You are advised to seek your own tax advice.
+
+### 12.4 Cash payouts
+
+The Challenge does not currently advertise a cash prize. If a cash prize is later added, the Entrant must receive it through our designated payment processor, [CONFIRM: payment processor name]. You must complete any onboarding, identity verification, and tax documentation that processor requires. If you do not complete these steps, you may forfeit the cash prize.
+
+### 12.5 Shipping
+
+You are responsible for providing accurate and complete shipping information. We are not responsible for lost, stolen, delayed, misdelivered, or refused shipments, including those caused by incorrect recipient information. Once a Dev Kit or physical prize leaves our or our fulfillment partner's possession, we are under no obligation to replace it. Prize fulfillment is subject to all applicable trade and export compliance requirements.
+
+---
+
+## 13. Release and limitation of liability
+
+To the fullest extent permitted by law, the Entrant releases and agrees to hold harmless devEco Consulting LLC, the Sponsor, the Partner Organizations, and their respective officers, employees, contractors, and agents from any and all liability for any injury, loss, or damage of any kind arising from or connected to its participation in the Challenge, its build or use of any hardware, the attendance of its personnel at any in-person event including the showcase or finale, or its acceptance or use of any Dev Kit or prize.
+
+The Entrant is responsible for building and operating its Project safely and lawfully. Nothing in this Section limits liability that cannot be limited under applicable law.
+
+---
+
+## 14. Code of conduct
+
+Everyone in the Challenge agrees to be respectful, inclusive, and kind, online and in person. This includes the community rules published on deveco.io, which apply to all participants. Harassment, discrimination, and bad-faith behavior are not welcome. Anyone who crosses that line may be removed from the Challenge, online or at any in-person event, at our discretion.
+
+---
+
+## 15. Disqualification
+
+We may disqualify an Entry or an Entrant, at our discretion, for any of the following:
+
+- Plagiarism or misrepresenting authorship.
+- Falling outside the scope or violating the content standards in Section 6.
+- Violating the code of conduct or the community rules.
+- Participating in more than one track, or entering the same Project in both tracks, in violation of Section 4.
+- Providing false information, or failing to meet eligibility under Section 4.
+- Violating export, sanctions, or other applicable law.
+- Attempting to compromise the fairness or operation of the Challenge.
+
+Where it is reasonable to do so, we will reach out first if something looks off.
+
+---
+
+## 16. Changes, cancellation, fraud, and force majeure
+
+We may update these Official Rules if we need to. We will post any changes on deveco.io, and your continued participation after a change means you accept it.
+
+If cheating, a bug, a bot, a virus, fraud, or any other event that cannot be reasonably anticipated or controlled affects the fairness, integrity, or feasibility of the Challenge, we reserve the right to change, suspend, or cancel the Challenge, in whole or in part, whether the cause is human or technical. If integrity cannot be restored, we may select winners from the eligible Entries received before the disruption.
+
+If we reasonably believe you have compromised the integrity or operation of the Challenge by cheating, hacking, using automation, or committing fraud, we may disqualify you, ban you from future contests we run, and pursue any remedy available to us under law.
+
+---
+
+## 17. Compliance with law and anti-corruption
+
+You agree to comply with all applicable domestic and international laws in connection with the Challenge, including export, sanctions, anti-corruption, and record-keeping laws such as the U.S. Foreign Corrupt Practices Act and the U.K. Bribery Act. You agree not to offer, pay, promise, or authorize anything of value to any person to improperly influence an official act or decision, secure an improper advantage, or otherwise act corruptly in connection with the Challenge.
+
+---
+
+## 18. General provisions
+
+**Governing law and venue.** These Official Rules are governed by the laws of the State of California, without regard to its conflict-of-law rules. You consent to the exclusive jurisdiction and venue of the state and federal courts located in San Diego County, California for any dispute arising from or relating to the Challenge. [CONFIRM with counsel: devEco Consulting LLC is a Delaware limited liability company with its principal place of business in San Diego, California. Confirm whether California and San Diego County, or Delaware, is the preferred governing law and venue.]
+
+**Informal resolution first.** Before either party starts litigation, you agree to first try to resolve any dispute informally by contacting us at help@thedeveco.com and allowing a reasonable period to resolve it.
+
+**Severability.** If any provision of these Official Rules is found unenforceable, the rest remain in effect.
+
+**No waiver.** Our failure to enforce any provision is not a waiver of it.
+
+**Entire agreement.** These Official Rules, together with the overview, the community rules, and the policies referenced on deveco.io, are the entire agreement between you and us regarding the Challenge.
+
+---
+
+## 19. Contact
+
+Questions about the Challenge or these Official Rules go to help@thedeveco.com. We post updates and answers on deveco.io. Reach out anytime.
+
+---
+
+*devEco Consulting LLC. These Official Rules govern Track B (Startups) of the Resilient America Preparedness Challenge and may be updated, with changes posted on deveco.io.*
